@@ -7,6 +7,7 @@ import { fileURLToPath } from "node:url";
 
 const outputDirectory = new URL("../out/", import.meta.url);
 const routes = [
+  "/loyai/",
   "/",
   "/manifesto/",
   "/landscape/",
@@ -172,5 +173,15 @@ test("does not publish external Google Font references", async () => {
 
     const contents = await readFile(join(file.parentPath, file.name), "utf8");
     assert.doesNotMatch(contents, externalFontHosts, join(file.parentPath, file.name));
+  }
+});
+
+test("serves Loyai preview and its local assets from /loyai/", async () => {
+  const html = await fetch(origin + "/loyai/").then(r => r.text());
+  assert.match(html, /Turn every interaction/);
+  for (const file of ["style.css","preview.js","wordmark.svg","signal-to-value.svg"]) {
+    const response = await fetch(origin + "/loyai/" + file);
+    assert.equal(response.status, 200, file);
+    assert.ok((await response.text()).length > 0, file);
   }
 });
