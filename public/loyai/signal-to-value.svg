@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
+  <title id="title">Signal to value</title>
+  <desc id="desc">Seven lavender signals of varying sizes converge through fine Amethyst paths into one luminous value node.</desc>
+  <g fill="none" stroke="#8555DF" stroke-width="2.1" stroke-linecap="round" opacity=".42">
+    <path d="M80 55 C400 55 732 50 919 175"/>
+    <path d="M258 37 C500 37 785 66 919 175"/>
+    <path d="M392 126 C590 126 816 110 919 175"/>
+    <path d="M612 133 C735 133 844 125 919 175"/>
+    <path d="M168 200 C460 200 747 208 919 175"/>
+    <path d="M485 253 C665 253 826 228 919 175"/>
+    <path d="M298 292 C576 292 788 250 919 175"/>
+  </g>
+  <g fill="#B39DDB" opacity=".60">
+    <circle cx="80" cy="55" r="28"/>
+    <circle cx="258" cy="37" r="21"/>
+    <circle cx="392" cy="126" r="60"/>
+    <circle cx="612" cy="133" r="39"/>
+    <circle cx="168" cy="200" r="46"/>
+    <circle cx="485" cy="253" r="25"/>
+    <circle cx="298" cy="292" r="32"/>
+  </g>
+  <circle cx="1000" cy="175" r="155" fill="#8555DF" opacity=".10"/>
+  <circle cx="1000" cy="175" r="113" fill="#8555DF" opacity=".17"/>
+  <circle cx="1000" cy="175" r="81" fill="#8555DF"/>
+  <circle cx="979" cy="154" r="25" fill="#B39DDB"/>
+</svg>
